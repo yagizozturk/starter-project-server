@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import { EventService } from "@/app/services/event-service";
 
-
 export async function GET() {
   const eventService = new EventService();
 
